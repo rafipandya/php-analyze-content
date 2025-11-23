@@ -1,0 +1,15 @@
+{
+    "name": "php/analyze-content",
+    "type": "project",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Php\\AnalyzeContent\\": "src/"
+        }
+    },
+    "minimum-stability": "stable",
+    "require": {
+        "fabpot/goutte": "^4.0",
+        "league/csv": "^9.27"
+    }
+}
